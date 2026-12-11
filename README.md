@@ -4,6 +4,12 @@ An end-to-end Machine Learning and MLOps service for analyzing YouTube comments 
 
 The repository includes the full pipeline: data ingestion, text preprocessing, TF-IDF + LightGBM training, DVC pipeline orchestration, MLflow/DagsHub experiment tracking & model registry, FastAPI inference & visualization endpoints, automated pytest suite, Docker containerization, and GitHub Actions CI/CD.
 
+## Live Deployment (Render)
+
+- **Live API:** [https://yt-analysis-zo39.onrender.com](https://yt-analysis-zo39.onrender.com)
+- **Swagger UI Docs:** [https://yt-analysis-zo39.onrender.com/docs](https://yt-analysis-zo39.onrender.com/docs)
+- **Health Check:** [https://yt-analysis-zo39.onrender.com/health](https://yt-analysis-zo39.onrender.com/health)
+
 ---
 
 ## Core Capabilities
