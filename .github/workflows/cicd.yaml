@@ -121,6 +121,6 @@ jobs:
       - name: Build & push Docker image
         if: secrets.DOCKERHUB_TOKEN != '' && secrets.DOCKERHUB_USERNAME != ''
         run: |
-          docker build -t yt-chrome-plugin .
-          docker tag yt-chrome-plugin:latest ${{ secrets.DOCKERHUB_USERNAME }}/yt-chrome-plugin:latest
-          docker push ${{ secrets.DOCKERHUB_USERNAME }}/yt-chrome-plugin:latest
+          docker build -t yt-analysis .
+          docker tag yt-analysis:latest ${{ secrets.DOCKERHUB_USERNAME }}/yt-analysis:latest
+          docker push ${{ secrets.DOCKERHUB_USERNAME }}/yt-analysis:latest

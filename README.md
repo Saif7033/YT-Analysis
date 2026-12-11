@@ -111,10 +111,19 @@ dvc push
 
 ## Docker
 
+Build the image locally using the custom [Dockerfile](Dockerfile):
+
 ```bash
-docker build -t yt-chrome-plugin .
-docker run --rm -p 5001:5000 yt-chrome-plugin
+docker build -t yt-analysis .
 ```
+
+Run the container locally:
+
+```bash
+docker run --rm -p 5001:5000 -e SKIP_MODEL_LOAD=1 yt-analysis
+```
+
+To push to your own Docker Hub repository via GitHub Actions, set `DOCKERHUB_USERNAME` and `DOCKERHUB_TOKEN` in your repository secrets (`<DOCKERHUB_USERNAME>/yt-analysis:latest`).
 
 ---
 
@@ -124,3 +133,9 @@ docker run --rm -p 5001:5000 yt-chrome-plugin
 - **MLOps:** DVC, MLflow, DagsHub, GitHub Actions
 - **Serving & Visualization:** FastAPI, Uvicorn, Pydantic, Matplotlib, WordCloud
 - **Testing & Packaging:** Pytest, Docker
+
+---
+
+## Developer
+
+- **[Saif Alam](https://github.com/Saif7033)** — [LinkedIn](https://www.linkedin.com/in/saifalam7033) | [GitHub](https://github.com/Saif7033)
